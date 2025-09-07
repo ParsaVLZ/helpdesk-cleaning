@@ -1,0 +1,12 @@
+# ignore all local datasets (raw and processed)
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor junk
+.DS_Store
+.vscode/
+.idea/
+EOF
